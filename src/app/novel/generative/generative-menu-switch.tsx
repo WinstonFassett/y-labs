@@ -42,7 +42,7 @@ const GenerativeMenuSwitch = ({
       ) : openApiKey ? (
         <Fragment>
           <Button
-            className="gap-1 rounded-none text-purple-500"
+            className="gap-1 rounded-none"
             variant="ghost"
             onClick={() => onOpenChange(true)}
             size="sm"

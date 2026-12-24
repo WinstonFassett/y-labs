@@ -59,7 +59,7 @@ export function VersionHistory() {
                     onClick={() => $versionHistory!.switchToVersion(versionKey)}
                     className={`w-full text-left p-3 rounded-lg transition-colors ${
                       versionKey === currentVersionId
-                        ? "bg-indigo-50 dark:bg-indigo-950 border border-indigo-200 dark:border-indigo-800"
+                        ? "bg-accent border border-muted-foreground/80"
                         : "hover:bg-gray-50 dark:hover:bg-gray-950 border border-transparent"
                     }`}
                   >
