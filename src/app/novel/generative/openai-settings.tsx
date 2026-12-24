@@ -35,7 +35,7 @@ export function OpenAiDialog() {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
+        <Button size="sm" variant="ghost" className="text-primary">
           AI...
         </Button>
       </DialogTrigger>

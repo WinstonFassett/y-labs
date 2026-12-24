@@ -55,7 +55,7 @@ export function TimelineControls({
           max={Math.max(0, totalVersions)}
           value={currentIndex+1}
           onChange={(e) => onJumpToSnapshot(parseInt(e.target.value)-1)}
-          className="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer"
+          className="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-primary"
         />
         
         <span className="text-sm text-gray-600 tabular-nums min-w-[4rem]">

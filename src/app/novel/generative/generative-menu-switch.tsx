@@ -47,7 +47,7 @@ const GenerativeMenuSwitch = ({
             onClick={() => onOpenChange(true)}
             size="sm"
           >
-            <Magic className="h-5 w-5" />
+            <Magic className="h-5 w-5 text-primary" />
             Ask AI
           </Button>
           {children}

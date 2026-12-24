@@ -70,7 +70,7 @@ const AISelectorCommands = ({ onSelect }: AISelectorCommandsProps) => {
             key={option.value}
             value={option.value}
           >
-            <option.icon className="h-4 w-4 text-muted-foreground" />
+            <option.icon className="h-4 w-4 text-primary" />
             {option.label}
           </CommandItem>
         ))}
@@ -85,7 +85,7 @@ const AISelectorCommands = ({ onSelect }: AISelectorCommandsProps) => {
           value="continue"
           className="gap-2 px-4"
         >
-          <StepForward className="h-4 w-4 text-muted-foreground" />
+          <StepForward className="h-4 w-4 text-primary" />
           Continue writing
         </CommandItem>
         <CommandItem 
@@ -99,7 +99,7 @@ const AISelectorCommands = ({ onSelect }: AISelectorCommandsProps) => {
             );
             onSelect(text, value)
           }}>
-          <Wand2Icon className="h-4 w-4 text-muted-foreground" />
+          <Wand2Icon className="h-4 w-4 text-primary" />
           Multistep Prompt
           </CommandItem>
       </CommandGroup>
