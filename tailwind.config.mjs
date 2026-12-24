@@ -35,8 +35,10 @@ export default {
         //   // foreground: "hsl(var(--primary-foreground))",
         // },
         primary: {
-          DEFAULT: colors.blue[500],
-          foreground: colors.blue[50],
+          // Calm teal-blue (hue ~192 hsl / 218 oklch). Light: oklch(0.50 0.085 218), dark: oklch(0.72 0.085 218).
+          // Values live in src/styles/global.css (:root and .dark).
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",

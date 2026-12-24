@@ -59,7 +59,7 @@ export function VersionHistory() {
                     onClick={() => $versionHistory!.switchToVersion(versionKey)}
                     className={`w-full text-left p-3 rounded-lg transition-colors ${
                       versionKey === currentVersionId
-                        ? "bg-indigo-50 dark:bg-indigo-950 border border-indigo-200 dark:border-indigo-800"
+                        ? "bg-primary/10 border border-primary"
                         : "hover:bg-gray-50 dark:hover:bg-gray-950 border border-transparent"
                     }`}
                   >
@@ -67,7 +67,7 @@ export function VersionHistory() {
                       <span className="text-sm font-medium text-gray-900 dark:text-gray-100">
                         Version {len - idx}{isLatest && " (Latest)"}
                       </span>
-                      <span className="text-xs text-gray-500 dark:text-gray-400">
+                      <span className="text-xs text-gray-600 dark:text-gray-400">
                         {new Date(version.date).toLocaleTimeString()}
                       </span>
                     </div>
